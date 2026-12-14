@@ -37,7 +37,7 @@ public class Viento : MonoBehaviour
             direccionx = Random.Range (-1, 2);
             direcciony = Random.Range (-1, 2);
             if (direccionx != 0 || direcciony != 0){
-            influencia = Random.Range (0.05f, 0.15f);
+            influencia = Random.Range (0.1f, 0.2f);
             print ("Direccion del viento: " + direccionx * influencia + "X\n" + direcciony * influencia + "Y\n");
             }
             else
