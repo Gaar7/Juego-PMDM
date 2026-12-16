@@ -7,71 +7,85 @@
             "id": "0b9a2c82-0bb8-4ae4-b11f-26b04ebb556c",
             "actions": [
                 {
-                    "name": "EjeX",
-                    "type": "PassThrough",
-                    "id": "de28c59c-bfa3-4def-ba18-ffe559006bc6",
-                    "expectedControlType": "Axis",
+                    "name": "Mover",
+                    "type": "Value",
+                    "id": "33058320-f099-4b93-8af2-66c1a6da1751",
+                    "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
-                },
-                {
-                    "name": "EjeY",
-                    "type": "PassThrough",
-                    "id": "775f1b86-9000-4384-9689-928c189dc7db",
-                    "expectedControlType": "Axis",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": true
                 }
             ],
             "bindings": [
                 {
-                    "name": "",
-                    "id": "ff797314-2fe0-408b-97bb-1dde07628dd2",
-                    "path": "<Keyboard>/a",
+                    "name": "WASD",
+                    "id": "45eb15a8-9064-4700-95a4-e717d56868b1",
+                    "path": "2DVector",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "EjeX",
-                    "isComposite": false,
+                    "action": "Mover",
+                    "isComposite": true,
                     "isPartOfComposite": false
                 },
                 {
-                    "name": "",
-                    "id": "2f4741f0-0e5f-48b3-9632-ec9d685e8b6a",
-                    "path": "<Keyboard>/d",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "EjeX",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "bbca5b04-5ed9-42da-9e3c-5cc33f78b57d",
+                    "name": "up",
+                    "id": "b758e2c2-d61a-4435-8448-b278fc08c007",
                     "path": "<Keyboard>/w",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "EjeY",
+                    "action": "Mover",
                     "isComposite": false,
-                    "isPartOfComposite": false
+                    "isPartOfComposite": true
                 },
                 {
-                    "name": "",
-                    "id": "144d9b54-cfe8-409b-aaaa-0a17cf2bf113",
+                    "name": "down",
+                    "id": "65be2123-0155-451d-98ea-abd08798f4d4",
                     "path": "<Keyboard>/s",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "EjeY",
+                    "action": "Mover",
                     "isComposite": false,
-                    "isPartOfComposite": false
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "left",
+                    "id": "ae3ca166-fa03-465f-b700-e364c73328c2",
+                    "path": "<Keyboard>/a",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Mover",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "right",
+                    "id": "954384c8-2630-4203-b1fb-3e2325bac1db",
+                    "path": "<Keyboard>/d",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Mover",
+                    "isComposite": false,
+                    "isPartOfComposite": true
                 }
             ]
         }
     ],
-    "controlSchemes": []
+    "controlSchemes": [
+        {
+            "name": "Movimiento",
+            "bindingGroup": "Movimiento",
+            "devices": [
+                {
+                    "devicePath": "<Keyboard>",
+                    "isOptional": false,
+                    "isOR": false
+                }
+            ]
+        }
+    ]
 }
