@@ -14,7 +14,7 @@
 
 * Mecánica que introduzca una constante de viento que varíe en fuerza y dirección cada cierto tiempo. Y afecte tanto al jugador como al enemigo.
 * Sistema de vidas que se reducen según el jugador o el enemigo vaya recibiendo cañonazos.
-* Movimiento del jugador asistido por otra mecánica de recogida y arriado de velas, que le permitirá reducir o aumentar la velocidad respectivamente.
+* Movimiento en base a los ejes X e Y.
 * Voleas de cañones que se disparan desde las bandas del barco (jugador y enemigos), con previsualización de trayectoria previa al disparo para el jugador. Los cañones disparan proyectiles individuales, que al impactar en el objetivo, reducirán la vida por un punto.
 * Los cañones del jugador contarán con un ángulo de disparo sobre el costado del mismo de unos 30-45º. Los del enemigo solo podrán disparar en ángulo recto.
 * Spawn constante y aleatorio de enemigos desde fuera del mapa. Una vez entren, no podrán salir. El jugador debe sobrevivir todo el tiempo posible. Y al morir, se mostrará la puntuación que ha conseguido destruyendo enemigos.
@@ -28,4 +28,4 @@
 * Una vez se baje de cierta cantidad de vida. Los barcos enemigos elegirán entre intentar huir del jugador, o tratar de embestirle, con una posibilidad de 80%-20% respectivamente.
 * Modificar la cámara para que siga al jugador por el mapa si este se acerca al borde la pantalla.
 * Añadir diferentes tipos de enemigos. Con velocidad, daño y vida distintas.
-
+* Movimiento del jugador asistido por otra mecánica de recogida y arriado de velas, que le permitirá reducir o aumentar la velocidad respectivamente.
