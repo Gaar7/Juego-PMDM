@@ -5,7 +5,7 @@
 ##### Estilo artístico:
 
 * Juego en vista de águila.
-* Pixel art con pixel snapping
+* Pixel art de 32x32 con pixel snapping
 * Cámara fija
 
 ##### 
