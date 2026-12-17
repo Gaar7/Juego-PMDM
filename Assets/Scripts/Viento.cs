@@ -26,7 +26,8 @@ public class Viento : MonoBehaviour
     {
         Vector2 velocidadViento = new Vector2(direccionx * influencia, direcciony * influencia);
 
-        rb.linearVelocity = velocidadViento;
+        //rb.linearVelocity += velocidadViento;
+        rb.AddForce (velocidadViento);
     }
 
     IEnumerator Movimiento()

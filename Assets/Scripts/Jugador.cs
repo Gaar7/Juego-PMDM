@@ -21,7 +21,8 @@ public class PlayerMovement2D : MonoBehaviour
     }
     private void FixedUpdate()
     {
-        rb.linearVelocity = direccion * velocidad;
+        //rb.linearVelocity = direccion * velocidad;
+        rb.AddForce (direccion * velocidad);
         Debug.Log($"Input: {inputActual} | Dir: {direccion} | Vel: {rb.linearVelocity}");
     }
 
